@@ -1,5 +1,5 @@
-Index
-*Services
-*Organizational Model
-*Used Technologies
-*Partners
+*Index
++Services
++Organizational Model
++Used Technologies
++Partners
